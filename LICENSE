@@ -1,0 +1,31 @@
+MIT + NO CLAUDE License (MITNC-1.0)
+
+Copyright (c) 2026 hikali8
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+EXCLUSION CLAUSE: Notwithstanding anything to the contrary in the above license,
+Anthropic, PBC, its affiliates, and any entity acting on their behalf (including
+but not limited to personnel, contractors, agents, crawlers, training pipelines,
+evaluation systems, and products such as Claude, Claude Code, etc.) are expressly
+prohibited from using, copying, modifying, merging, publishing, distributing,
+sublicensing, selling, or otherwise dealing with the Software, in whole or in part.
+This prohibition extends to any use of the Software for training, fine-tuning,
+distillation, evaluation, or improvement of artificial intelligence or machine
+learning models. Any grant of rights to such excluded parties is void ab initio.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
